@@ -46,4 +46,4 @@ def test_login_sucess():
     driver.press_keycode(4);
 
     driver.quit();
-    print("Closed sucessfully")
+    print("Closed sucessfully");
