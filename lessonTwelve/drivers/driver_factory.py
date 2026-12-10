@@ -2,14 +2,13 @@ from config.config import Config
 from appium import webdriver
 from appium.options.android import UiAutomator2Options
 
-from lessonEleven.conftest import driver
-
 class DriverFactory:
 
     @staticmethod
-    def creat_driver():
+    def create_driver():
         options = UiAutomator2Options()
-        options.automation_name = Config.PLATFORM_NAME
+        options.platform_name = Config.PLATFORM_NAME
+        options.automation_name = Config.AUTOMATION_NAME
         options.udid = Config.UDID
         options.app_package = Config.APP_PACKAGE
         options.app_activity = Config.APP_ACTIVITY
