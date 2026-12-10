@@ -1,0 +1,42 @@
+2026-12-10 12:48:35,358 - INFO - Starting Appium driver initialization
+2026-12-10 12:51:59,749 - INFO - Starting Appium driver initialization
+2026-12-10 12:52:04,203 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="Login"]')
+2026-12-10 12:52:04,850 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 12:52:04,850 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 12:52:06,828 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 12:52:06,828 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 12:52:08,028 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="LOGIN"]')
+2026-12-10 12:52:09,686 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 12:52:09,687 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 12:55:06,380 - INFO - Starting Appium driver initialization
+2026-12-10 12:55:10,954 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="Login"]')
+2026-12-10 12:55:11,541 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 12:55:11,541 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 12:55:13,878 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 12:55:13,878 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 12:55:15,742 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="LOGIN"]')
+2026-12-10 12:55:17,195 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 12:55:17,195 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 12:55:20,348 - INFO - Screenshot saved: screenshots/login_success.png
+2026-12-10 13:08:56,974 - INFO - Starting Appium driver initialization
+2026-12-10 13:09:04,797 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="Login"]')
+2026-12-10 13:09:06,241 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 13:09:06,241 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 13:09:08,164 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 13:09:08,165 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 13:09:10,065 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="LOGIN"]')
+2026-12-10 13:09:11,039 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 13:09:11,039 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 13:09:14,325 - ERROR - Test failed: test_valid_login
+2026-12-10 13:09:14,326 - INFO - Failure screenshot saved: screenshots/test_valid_login_20261210_130913.png
+2026-12-10 13:11:33,182 - INFO - Starting Appium driver initialization
+2026-12-10 13:11:37,622 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="Login"]')
+2026-12-10 13:11:38,491 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 13:11:38,491 - INFO - Finding element: ('accessibility id', 'input-email')
+2026-12-10 13:11:40,406 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 13:11:40,406 - INFO - Finding element: ('accessibility id', 'input-password')
+2026-12-10 13:11:42,867 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="LOGIN"]')
+2026-12-10 13:11:43,970 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 13:11:43,971 - INFO - Finding element: ('xpath', '//android.widget.TextView[@text="You are logged in!"]')
+2026-12-10 13:11:47,340 - ERROR - Test failed: test_valid_login
+2026-12-10 13:11:47,340 - INFO - Screenshot saved: screenshots/test_valid_login_20261210_131146.png
